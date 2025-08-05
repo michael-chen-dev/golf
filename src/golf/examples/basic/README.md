@@ -1,6 +1,6 @@
-# Golf MCP Project Template
+# Golf MCP Project Template (Basic)
 
-This is a generic template for creating MCP servers with Golf. Use `golf init <project-name>` to bootstrap new projects from this template.
+This is a basic template for creating MCP servers with Golf. It includes development authentication for easy testing. Use `golf init <project-name>` to bootstrap new projects from this template.
 
 ## About Golf
 
@@ -16,7 +16,7 @@ After initializing your project:
    ```
 
 2. **Configure authentication (optional):**
-   Edit `auth.py` to set up JWT, OAuth, API key, or development authentication.
+   This template includes development authentication in `auth.py` with sample tokens. Edit the file to set up JWT, OAuth, or API key authentication for production use.
 
 3. **Build and run your server:**
    ```bash
